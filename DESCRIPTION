@@ -1,9 +1,9 @@
 Package: future
-Version: 1.82.0
+Version: 1.83.0
 Title: Unified Parallel and Distributed Processing in R for Everyone
 Depends: R (>= 3.2.0)
-Imports: globals (>= 0.18.0), listenv (>= 0.8.0), parallel, parallelly
-        (>= 1.44.0), tools, utils
+Imports: globals (>= 0.20.0), listenv (>= 1.1.0), parallel, parallelly
+        (>= 1.48.0), tools, utils
 Suggests: digest, methods, RhpcBLASctl, R.rsp, markdown
 VignetteBuilder: R.rsp
 Authors@R: c(person("Henrik", "Bengtsson",
@@ -45,15 +45,15 @@ Collate: '000.bquote.R' '000.import.R' '000.re-exports.R'
         'backend_api-ConstantFuture-class.R'
         'backend_api-Future-class.R' 'backend_api-FutureRegistry.R'
         'backend_api-UniprocessFuture-class.R'
-        'backend_api-evalFuture.R' 'core_api-cancel.R'
-        'core_api-future.R' 'core_api-reset.R' 'core_api-resolved.R'
-        'core_api-value.R' 'delayed_api-futureAssign.R'
-        'delayed_api-futureOf.R' 'demo_api-mandelbrot.R'
-        'infix_api-01-futureAssign_OP.R' 'infix_api-02-globals_OP.R'
-        'infix_api-03-seed_OP.R' 'infix_api-04-stdout_OP.R'
-        'infix_api-05-conditions_OP.R' 'infix_api-06-lazy_OP.R'
-        'infix_api-07-label_OP.R' 'infix_api-08-plan_OP.R'
-        'infix_api-09-tweak_OP.R'
+        'backend_api-evalFuture.R' 'backend_api-waitForWorker.R'
+        'core_api-cancel.R' 'core_api-future.R' 'core_api-reset.R'
+        'core_api-resolved.R' 'core_api-value.R'
+        'delayed_api-futureAssign.R' 'delayed_api-futureOf.R'
+        'demo_api-mandelbrot.R' 'infix_api-01-futureAssign_OP.R'
+        'infix_api-02-globals_OP.R' 'infix_api-03-seed_OP.R'
+        'infix_api-04-stdout_OP.R' 'infix_api-05-conditions_OP.R'
+        'infix_api-06-lazy_OP.R' 'infix_api-07-label_OP.R'
+        'infix_api-08-plan_OP.R' 'infix_api-09-tweak_OP.R'
         'protected_api-FutureCondition-class.R'
         'protected_api-FutureGlobals-class.R'
         'protected_api-FutureResult-class.R' 'protected_api-futures.R'
@@ -64,19 +64,19 @@ Collate: '000.bquote.R' '000.import.R' '000.re-exports.R'
         'utils-immediateCondition.R' 'utils-marshalling.R'
         'utils-objectSize.R' 'utils-options.R' 'utils-prune_pkg_code.R'
         'utils-registerClusterTypes.R' 'utils-rng_utils.R'
-        'utils-signalEarly.R' 'utils-stealth_sample.R'
-        'utils-sticky_globals.R' 'utils-tweakExpression.R'
-        'utils-uuid.R' 'utils-whichIndex.R' 'utils_api-backtrace.R'
-        'utils_api-capture_journals.R' 'utils_api-futureCall.R'
-        'utils_api-futureSessionInfo.R' 'utils_api-makeClusterFuture.R'
-        'utils_api-minifuture.R' 'utils_api-nbrOfWorkers.R'
-        'utils_api-plan.R' 'utils_api-plan-with.R'
-        'utils_api-sessionDetails.R' 'utils_api-tweak.R' 'zzz.R'
+        'utils-signalEarly.R' 'utils-sticky_globals.R'
+        'utils-tweakExpression.R' 'utils-uuid.R' 'utils-whichIndex.R'
+        'utils_api-backtrace.R' 'utils_api-capture_journals.R'
+        'utils_api-futureCall.R' 'utils_api-futureSessionInfo.R'
+        'utils_api-makeClusterFuture.R' 'utils_api-minifuture.R'
+        'utils_api-nbrOfWorkers.R' 'utils_api-plan.R'
+        'utils_api-plan-with.R' 'utils_api-sessionDetails.R'
+        'utils_api-tweak.R' 'zzz.R'
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-11-01 17:03:49 UTC; hb
+Packaged: 2026-12-04 23:17:34 UTC; hb
 Author: Henrik Bengtsson [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-7579-5165>)
 Maintainer: Henrik Bengtsson <henrikb@braju.com>
 Repository: CRAN
-Date/Publication: 2026-11-02 16:20:02 UTC
+Date/Publication: 2026-12-05 02:30:16 UTC
